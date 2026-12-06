@@ -1,0 +1,179 @@
+[
+  {
+    "id": "demo-salon",
+    "name": "Demo Salon & Bakery",
+    "phone_number_id": "*",
+    "owner_wa": "",
+    "address": "1 Example Street, Demo City",
+    "currency": "$",
+    "capacity": 1,
+    "slot_step": 30,
+    "lead_minutes": 60,
+    "days_ahead": 14,
+    "hours": {
+      "mon": [
+        "08:00",
+        "17:00"
+      ],
+      "tue": [
+        "08:00",
+        "17:00"
+      ],
+      "wed": [
+        "08:00",
+        "17:00"
+      ],
+      "thu": [
+        "08:00",
+        "17:00"
+      ],
+      "fri": [
+        "08:00",
+        "17:00"
+      ],
+      "sat": [
+        "09:00",
+        "14:00"
+      ],
+      "sun": null
+    },
+    "services": [
+      {
+        "id": "silk",
+        "name": "Silk press",
+        "mins": 90,
+        "price": 250
+      },
+      {
+        "id": "braids",
+        "name": "Knotless braids",
+        "mins": 240,
+        "price": 450
+      },
+      {
+        "id": "cut",
+        "name": "Cut & style",
+        "mins": 60,
+        "price": 180
+      },
+      {
+        "id": "wash",
+        "name": "Wash & blow-dry",
+        "mins": 45,
+        "price": 120
+      },
+      {
+        "id": "nails",
+        "name": "Gel nails",
+        "mins": 60,
+        "price": 200
+      }
+    ],
+    "payments": {
+      "mode": "none"
+    },
+    "lead_days": 1,
+    "capacity_per_day": {
+      "default": 6,
+      "sat": 10
+    },
+    "pickup_windows": [
+      {
+        "id": "am",
+        "start": "09:00",
+        "end": "12:00",
+        "capacity": 5
+      },
+      {
+        "id": "pm",
+        "start": "14:00",
+        "end": "17:00"
+      }
+    ],
+    "products": [
+      {
+        "id": "bday",
+        "name": "Birthday cake",
+        "price": 250,
+        "lead_days": 2,
+        "note": "What should we write on the cake?",
+        "photo": true,
+        "options": [
+          {
+            "id": "size",
+            "label": "Size",
+            "choices": [
+              {
+                "id": "1kg",
+                "title": "1kg (serves 10)",
+                "price": 250
+              },
+              {
+                "id": "2kg",
+                "title": "2kg (serves 20)",
+                "price": 450
+              }
+            ]
+          },
+          {
+            "id": "flavour",
+            "label": "Flavour",
+            "choices": [
+              {
+                "id": "choc",
+                "title": "Chocolate"
+              },
+              {
+                "id": "van",
+                "title": "Vanilla"
+              },
+              {
+                "id": "rv",
+                "title": "Red velvet"
+              },
+              {
+                "id": "carrot",
+                "title": "Carrot"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cup",
+        "name": "Cupcakes x12",
+        "price": 120,
+        "lead_days": 1,
+        "options": [
+          {
+            "id": "flavour",
+            "label": "Flavour",
+            "choices": [
+              {
+                "id": "choc",
+                "title": "Chocolate"
+              },
+              {
+                "id": "van",
+                "title": "Vanilla"
+              },
+              {
+                "id": "mix",
+                "title": "Mixed box"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "custom",
+        "name": "Wedding / custom cake",
+        "price": 1200,
+        "lead_days": 7,
+        "units": 3,
+        "note": "Tell us about the design: tiers, colours, theme.",
+        "photo": true
+      }
+    ]
+  }
+]

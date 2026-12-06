@@ -1,0 +1,16 @@
+{
+  "name": "whatsapp-booking-bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "WhatsApp appointment booking and pre-order bot (Cloud API, lists + buttons). Early-stage demo.",
+  "license": "MIT",
+  "author": "Nels Patel",
+  "type": "module",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "start:env": "node --disable-warning=ExperimentalWarning --env-file=.env src/server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.js\"",
+    "sim": "node --disable-warning=ExperimentalWarning scripts/simulate.js"
+  }
+}
